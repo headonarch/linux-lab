@@ -1,0 +1,9 @@
+[Unit]
+Description= Timer for pacman_update.service
+
+[Timer]
+OnCalendar=Weekly
+Persistant=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,8 @@
+[Unit]
+Description= Update OS service
+
+[Service]
+Type=oneshot
+ExecStart=/home/headon/Documents/shell_learn/Pacman/pacman_update.sh
+
+

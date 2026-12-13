@@ -1,0 +1,7 @@
+[Unit]
+Description=Timer for clean_cache.service
+[Timer]
+OnCalendar=Weekly
+Persistant=true
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,8 @@
+[Unit]
+Description= Авто очистка pacman cache and organs
+
+[Service]
+Type=oneshot
+ExecStart=/home/headon/Documents/shell_learn/clean_cache_auto.sh
+
+
